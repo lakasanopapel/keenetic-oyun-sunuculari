@@ -8,6 +8,14 @@ Keenetic modemde çalışır. Warzone'un hangi ülkelerin sunucularına bağlana
 
 Titan modelinde, PlayStation 5 ve Warzone ile denendi. Diğer modeller denenmedi. Keenetic'in resmi ürünü değildir, kurulum senin sorumluluğundadır.
 
+## 1.1'de ne değişti?
+
+- **Seçmediğin ülkeye bağlanma hatası düzeltildi.** Eski sürüm yalnız daha önce görülen sunucuları engelliyordu, yeni açılan bir sunucu geçebiliyordu. Artık seçilmeyen ülkelerin Vultr, Google ve Microsoft'taki bilinen adresleri baştan engellenir.
+- Ülkesi sonradan anlaşılan sunucuya yeni başlamış bağlantı kesilir. Süren maç kesilmez.
+- Oyunun giriş sunucusu artık maç sayılmaz.
+
+1.0 kullanıyorsan yeni zip'i indir, `KUR.bat` → **1**. Ülke seçimlerin ve maç geçmişin silinmez.
+
 ## Ekran görüntüleri
 
 **Ülkeler ve pingler:** İstediğin ülkeleri işaretlersin, yanında tahmini ping yazar.
@@ -42,6 +50,7 @@ Titan modelinde, PlayStation 5 ve Warzone ile denendi. Diğer modeller denenmedi
 3. Oyunu kapat, zip'i ayıkla, `KUR.bat` dosyasını aç, **1** yaz. Adresi boş bırak, şifreye `keenetic` yaz.
 4. **Atlama:** `KUR.bat` dosyasını yeniden aç, **3** yaz ve kendi şifreni belirle. Hazır şifreyi herkes biliyor.
 5. Modem sayfasını yenile: Oyun Sunucuları → Sunucu Filtresi. Cihazını ve ülkelerini seç, **Kaydet**'e bas, filtreyi aç.
+6. Oyunu tamamen kapatıp yeniden aç. Ülke değiştirdiğinde de aynısını yap.
 
 Kaldırmak için `KUR.bat` → **4**. Bütün adımlar zip'in içindeki `KURULUM.html` sayfasında da yazılı.
 
@@ -50,6 +59,7 @@ Kaldırmak için `KUR.bat` → **4**. Bütün adımlar zip'in içindeki `KURULUM
 - Kodunu yapay zeka Claude yazdı ve güvenlik için inceledi. Bu, bağımsız bir uzman incelemesi değildir ve hiçbir program yüzde yüz güvenli değildir.
 - İnternete kapı açmaz, sayfası yalnız ev ağında açılır.
 - Sunucuların ülkesini bulmak için yalnız sunucu adresleri ip-api.com'a sorulur.
+- Modeminde curl varsa Vultr'in herkese açık adres listesi günde bir kez geofeed.constant.com'dan indirilir.
 
 ## Takılırsan yardım ederim
 
@@ -74,9 +84,12 @@ Choose which countries' Warzone servers your PlayStation 5 connects to. It runs 
 3. Close the game, extract the zip, open KUR.bat and type 1. Leave the address empty; the password is keenetic.
 4. Open KUR.bat again, type 3 and set your own password. Do not skip this: everyone knows the default one.
 5. Refresh the router page: "Oyun Sunucuları" (Game Servers) → "Sunucu Filtresi" (Server Filter). Pick your console and countries, press "Kaydet" (Save) and turn the filter on.
+6. Fully close and restart the game. Do the same whenever you change countries.
+
+**New in 1.1:** Fixed connections to countries you did not select. Known Vultr, Google and Microsoft address ranges of unselected countries are now blocked from the start. To update from 1.0, download the new zip and run KUR.bat → 1; your settings are kept.
 
 > **Warning:** Tested only on the Titan model with PS5 and Warzone. Other models are untested; if yours is not listed, do not guess the command. This is not an official Keenetic product; you install it at your own risk.
 
-**Security:** The code was written and security-reviewed by the AI Claude. This is not an independent expert audit, and no program is 100% secure. It does not open any port to the internet. Only server addresses are sent to ip-api.com to find their country.
+**Security:** The code was written and security-reviewed by the AI Claude. This is not an independent expert audit, and no program is 100% secure. It does not open any port to the internet. Only server addresses are sent to ip-api.com to find their country. If curl is installed on the router, Vultr's public address list is downloaded once a day from geofeed.constant.com.
 
 **Need help?** I help for free. WhatsApp username: `lakasanopapel`, e-mail: lakasanopapel@gmail.com
