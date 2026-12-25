@@ -8,6 +8,20 @@ Keenetic modemde çalışır. Warzone'un hangi ülkelerin sunucularına bağlana
 
 Titan modelinde, PlayStation 5 ve Warzone ile denendi. Diğer modeller denenmedi. Keenetic'in resmi ürünü değildir, kurulum senin sorumluluğundadır.
 
+## Ekran görüntüleri
+
+**Ülkeler ve pingler:** İstediğin ülkeleri işaretlersin, yanında tahmini ping yazar.
+
+![Oyun Sunucuları sayfası: ülkeler ve pingler](resim/ulkeler-ve-pingler.png)
+
+**Maç geçmişi:** Hangi maçta hangi şehre bağlandığını gösterir.
+
+![Ülkelere göre maçlar ve son maçlar](resim/mac-gecmisi.png)
+
+**Masaüstü penceresi:** Modeme girmeden bakmak için küçük Windows penceresi.
+
+![Masaüstü penceresi: ülkeler ve maçlar](resim/masaustu-penceresi.png)
+
 ## Kurulum
 
 1. Modem paneline gir (`192.168.1.1`). Yönetim → Sistem Ayarları → Bileşen seçenekleri: **Open Package desteği** ile **Netfilter için çekirdek modülleri**ni işaretle, yüklemeyi onayla.
@@ -50,6 +64,8 @@ Kurulumda sorun çıkarsa ücretsiz yardımcı olurum.
 # English
 
 Choose which countries' Warzone servers your PlayStation 5 connects to. It runs on your Keenetic router and is free. The interface is in Turkish; button names are translated below.
+
+![Game Servers page: allowed countries and estimated pings](resim/ulkeler-ve-pingler.png)
 
 **[⬇️ Download the latest version](../../releases/latest)**
 
